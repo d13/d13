@@ -7,7 +7,7 @@ I ❤️ open source!
 ## My Work & Shenanigans
 
 - [GitLens for VS Code](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens): the most popular Git extension on the Visual Studio Marketplace
-- [Web Component AI Tools for VS Code](https://marketplace.visualstudio.com/items?itemName=d13.vscode-web-components-ai): help AI agents build with your web components and web component libraries
+- [Web Component AI Tools for VS Code & Agents](https://d13.github.io/projects/web-component-ai-tools/): help AI agents build with your web components and web component libraries
 - [Portfolio site](https://keithdaulton.com/): finally updated after being nearly untouched since 2015
 - [Skunkworks site](https://d13.github.io/): where I noodle around with new ideas and techniques
 
